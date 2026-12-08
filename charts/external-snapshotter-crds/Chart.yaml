@@ -5,8 +5,8 @@ description: >-
   A Helm chart to install the CustomResourceDefinitions for the Kubernetes CSI
   external-snapshotter (VolumeSnapshot and VolumeGroupSnapshot APIs)
 type: application
-version: 8.7.0
-appVersion: 8.7.0
+version: 8.7.1
+appVersion: 8.7.1
 kubeVersion: ">=1.25.0-0"
 home: https://kubernetes-csi.github.io/docs/snapshot-controller.html
 sources:
@@ -70,14 +70,14 @@ annotations:
       url: https://github.com/kubernetes-csi/external-snapshotter
     - name: Upstream CRD source (client/config/crd)
       url: >-
-        https://github.com/kubernetes-csi/external-snapshotter/tree/v8.7.0/client/config/crd
+        https://github.com/kubernetes-csi/external-snapshotter/tree/v8.7.1/client/config/crd
     - name: Chart source
       url: >-
         https://github.com/dsohqlab/helm-charts/tree/main/charts/external-snapshotter-crds
     - name: Verify signature and attestations
       url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
   helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-csi/external-snapshotter
-  helm.dsohqlab.com/upstream-tag: v8.7.0
-  helm.dsohqlab.com/upstream-commit: 9cc6050ab00a0c56d84ba0279e518a00367363e7
+  helm.dsohqlab.com/upstream-tag: v8.7.1
+  helm.dsohqlab.com/upstream-commit: 9aea5b81a82aa262567bb4345c1caf2510d026dc
   artifacthub.io/changes: |
-    - Initial release, CRDs from upstream v8.7.0
+    - Initial release, CRDs from upstream v8.7.1

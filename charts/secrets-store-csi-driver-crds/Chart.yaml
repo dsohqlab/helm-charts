@@ -5,8 +5,8 @@ description: >-
   A Helm chart to install the CustomResourceDefinitions for Secrets Store CSI
   driver for Kubernetes secrets
 type: application
-version: 1.6.1
-appVersion: 1.6.1
+version: 1.6.2
+appVersion: 1.6.2
 kubeVersion: ">=1.16.0-0"
 home: https://secrets-store-csi-driver.sigs.k8s.io
 icon: https://github.com/kubernetes/kubernetes/blob/master/logo/logo.png
@@ -41,14 +41,14 @@ annotations:
       url: https://github.com/kubernetes-sigs/secrets-store-csi-driver
     - name: Upstream CRD source (config/crd/bases)
       url: >-
-        https://github.com/kubernetes-sigs/secrets-store-csi-driver/tree/v1.6.1/config/crd/bases
+        https://github.com/kubernetes-sigs/secrets-store-csi-driver/tree/v1.6.2/config/crd/bases
     - name: Chart source
       url: >-
         https://github.com/dsohqlab/helm-charts/tree/main/charts/secrets-store-csi-driver-crds
     - name: Verify signature and attestations
       url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
   helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/secrets-store-csi-driver
-  helm.dsohqlab.com/upstream-tag: v1.6.1
-  helm.dsohqlab.com/upstream-commit: 0e4ceeb734246e1de5267d8968023a3c8dcff39a
+  helm.dsohqlab.com/upstream-tag: v1.6.2
+  helm.dsohqlab.com/upstream-commit: 10cd116be04e012b283c0811618b182b20741e89
   artifacthub.io/changes: |
-    - Initial release, CRDs from upstream v1.6.1
+    - Initial release, CRDs from upstream v1.6.2

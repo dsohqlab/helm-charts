@@ -3,7 +3,7 @@
 A Helm chart to install the CustomResourceDefinitions for Secrets Store CSI driver for Kubernetes secrets.
 
 CRDs are copied verbatim from [kubernetes-sigs/secrets-store-csi-driver](https://github.com/kubernetes-sigs/secrets-store-csi-driver)
-at tag [`v1.6.1`](https://github.com/kubernetes-sigs/secrets-store-csi-driver/tree/v1.6.1) (commit `0e4ceeb734246e1de5267d8968023a3c8dcff39a`),
+at tag [`v1.6.2`](https://github.com/kubernetes-sigs/secrets-store-csi-driver/tree/v1.6.2) (commit `10cd116be04e012b283c0811618b182b20741e89`),
 path(s) `config/crd/bases`, and rendered as regular Helm templates so that
 `helm upgrade` updates them (Helm's own `crds/` directory never upgrades).
 
