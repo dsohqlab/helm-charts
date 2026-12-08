@@ -3,6 +3,65 @@ entries:
   aws-load-balancer-controller-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v3.7.1
+      artifacthub.io/crds: |
+        - kind: ALBTargetControlConfig
+          version: v1beta1
+          name: albtargetcontrolconfigs.elbv2.k8s.aws
+          displayName: ALBTargetControlConfig
+          description: ALBTargetControlConfig is the Schema for the albtargetcontrolconfigs API
+        - kind: IngressClassParams
+          version: v1beta1
+          name: ingressclassparams.elbv2.k8s.aws
+          displayName: IngressClassParams
+          description: IngressClassParams is the Schema for the IngressClassParams API
+        - kind: TargetGroupBinding
+          version: v1beta1
+          name: targetgroupbindings.elbv2.k8s.aws
+          displayName: TargetGroupBinding
+          description: TargetGroupBinding is the Schema for the TargetGroupBinding API
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://kubernetes-sigs.github.io/aws-load-balancer-controller
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/aws-load-balancer-controller
+        - name: Upstream CRD source (config/crd/bases)
+          url: >-
+            https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.7.1/config/crd/bases
+        - name: Chart source
+          url: >-
+            https://github.com/dsohqlab/helm-charts/tree/main/charts/aws-load-balancer-controller-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: b968b86112b7202ea8cf1e43198fb0bce09cc9ba
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/aws-load-balancer-controller
+      helm.dsohqlab.com/upstream-tag: v3.7.1
+    apiVersion: v2
+    appVersion: 3.7.1
+    created: "2026-12-08T14:56:09.45907493Z"
+    description: A Helm chart to install the CustomResourceDefinitions for AWS Load
+      Balancer Controller
+    digest: 525d2c5b1f7ea50c6d66968e54b1044ca7baeb95ff7b969b74d624a1b1218248
+    home: https://kubernetes-sigs.github.io/aws-load-balancer-controller
+    icon: https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/assets/images/aws_load_balancer_icon.svg
+    keywords:
+    - crds
+    - aws-load-balancer-controller
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: aws-load-balancer-controller-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/aws-load-balancer-controller
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/aws-load-balancer-controller-crds-3.7.1/aws-load-balancer-controller-crds-3.7.1.tgz
+    version: 3.7.1
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v3.6.3
       artifacthub.io/crds: |
         - kind: ALBTargetControlConfig
@@ -990,6 +1049,91 @@ entries:
   external-snapshotter-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v8.7.1
+      artifacthub.io/crds: |
+        - kind: VolumeGroupSnapshotClass
+          version: v1beta2
+          name: volumegroupsnapshotclasses.groupsnapshot.storage.k8s.io
+          displayName: VolumeGroupSnapshotClass
+          description: >-
+            VolumeGroupSnapshotClass specifies parameters that a underlying storage system
+            uses when creating a volume group snapshot
+        - kind: VolumeGroupSnapshotContent
+          version: v1beta2
+          name: volumegroupsnapshotcontents.groupsnapshot.storage.k8s.io
+          displayName: VolumeGroupSnapshotContent
+          description: >-
+            VolumeGroupSnapshotContent represents the actual "on-disk" group snapshot
+            object in the underlying storage system
+        - kind: VolumeGroupSnapshot
+          version: v1beta2
+          name: volumegroupsnapshots.groupsnapshot.storage.k8s.io
+          displayName: VolumeGroupSnapshot
+          description: >-
+            VolumeGroupSnapshot is a user's request for creating either a point-in-time
+            group snapshot or binding to a pre-existing group snapshot.
+        - kind: VolumeSnapshotClass
+          version: v1
+          name: volumesnapshotclasses.snapshot.storage.k8s.io
+          displayName: VolumeSnapshotClass
+          description: >-
+            VolumeSnapshotClass specifies parameters that a underlying storage system uses
+            when creating a volume snapshot
+        - kind: VolumeSnapshotContent
+          version: v1
+          name: volumesnapshotcontents.snapshot.storage.k8s.io
+          displayName: VolumeSnapshotContent
+          description: >-
+            VolumeSnapshotContent represents the actual "on-disk" snapshot object in the
+            underlying storage system
+        - kind: VolumeSnapshot
+          version: v1
+          name: volumesnapshots.snapshot.storage.k8s.io
+          displayName: VolumeSnapshot
+          description: >-
+            VolumeSnapshot is a user's request for either creating a point-in-time snapshot
+            of a persistent volume, or binding to a pre-existing snapshot.
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://kubernetes-csi.github.io/docs/snapshot-controller.html
+        - name: Upstream repository
+          url: https://github.com/kubernetes-csi/external-snapshotter
+        - name: Upstream CRD source (client/config/crd)
+          url: >-
+            https://github.com/kubernetes-csi/external-snapshotter/tree/v8.7.1/client/config/crd
+        - name: Chart source
+          url: >-
+            https://github.com/dsohqlab/helm-charts/tree/main/charts/external-snapshotter-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 9aea5b81a82aa262567bb4345c1caf2510d026dc
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-csi/external-snapshotter
+      helm.dsohqlab.com/upstream-tag: v8.7.1
+    apiVersion: v2
+    appVersion: 8.7.1
+    created: "2026-12-08T14:56:09.752868484Z"
+    description: A Helm chart to install the CustomResourceDefinitions for the Kubernetes
+      CSI external-snapshotter (VolumeSnapshot and VolumeGroupSnapshot APIs)
+    digest: ff3a7741f6e887442b76500631b72bba64e3b776a83c393d0bb2b3ef8840d9f0
+    home: https://kubernetes-csi.github.io/docs/snapshot-controller.html
+    keywords:
+    - crds
+    - external-snapshotter
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: external-snapshotter-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-csi/external-snapshotter
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/external-snapshotter-crds-8.7.1/external-snapshotter-crds-8.7.1.tgz
+    version: 8.7.1
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v8.7.0
       artifacthub.io/crds: |
         - kind: VolumeGroupSnapshotClass
@@ -1859,6 +2003,62 @@ entries:
   secrets-store-csi-driver-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.6.2
+      artifacthub.io/crds: |
+        - kind: SecretProviderClass
+          version: v1
+          name: secretproviderclasses.secrets-store.csi.x-k8s.io
+          displayName: SecretProviderClass
+          description: SecretProviderClass is the Schema for the secretproviderclasses API
+        - kind: SecretProviderClassPodStatus
+          version: v1
+          name: secretproviderclasspodstatuses.secrets-store.csi.x-k8s.io
+          displayName: SecretProviderClassPodStatus
+          description: >-
+            SecretProviderClassPodStatus is the Schema for the
+            secretproviderclassespodstatus API
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://secrets-store-csi-driver.sigs.k8s.io
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/secrets-store-csi-driver
+        - name: Upstream CRD source (config/crd/bases)
+          url: >-
+            https://github.com/kubernetes-sigs/secrets-store-csi-driver/tree/v1.6.2/config/crd/bases
+        - name: Chart source
+          url: >-
+            https://github.com/dsohqlab/helm-charts/tree/main/charts/secrets-store-csi-driver-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 10cd116be04e012b283c0811618b182b20741e89
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/secrets-store-csi-driver
+      helm.dsohqlab.com/upstream-tag: v1.6.2
+    apiVersion: v2
+    appVersion: 1.6.2
+    created: "2026-12-08T14:56:10.079097532Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Secrets
+      Store CSI driver for Kubernetes secrets
+    digest: e95634efd7c0c1427f5dca7532240637bfdcc846fffaa263a6b2ab4f9d571e5a
+    home: https://secrets-store-csi-driver.sigs.k8s.io
+    icon: https://github.com/kubernetes/kubernetes/blob/master/logo/logo.png
+    keywords:
+    - crds
+    - secrets-store-csi-driver
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: secrets-store-csi-driver-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/secrets-store-csi-driver
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/secrets-store-csi-driver-crds-1.6.2/secrets-store-csi-driver-crds-1.6.2.tgz
+    version: 1.6.2
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v1.6.1
       artifacthub.io/crds: |
         - kind: SecretProviderClass
@@ -1914,6 +2114,103 @@ entries:
     - https://github.com/dsohqlab/helm-charts/releases/download/secrets-store-csi-driver-crds-1.6.1/secrets-store-csi-driver-crds-1.6.1.tgz
     version: 1.6.1
   traefik-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v3.8.1
+      artifacthub.io/crds: |
+        - kind: IngressRoute
+          version: v1alpha1
+          name: ingressroutes.traefik.io
+          displayName: IngressRoute
+          description: IngressRoute is the CRD implementation of a Traefik HTTP Router.
+        - kind: IngressRouteTCP
+          version: v1alpha1
+          name: ingressroutetcps.traefik.io
+          displayName: IngressRouteTCP
+          description: IngressRouteTCP is the CRD implementation of a Traefik TCP Router.
+        - kind: IngressRouteUDP
+          version: v1alpha1
+          name: ingressrouteudps.traefik.io
+          displayName: IngressRouteUDP
+          description: IngressRouteUDP is a CRD implementation of a Traefik UDP Router.
+        - kind: Middleware
+          version: v1alpha1
+          name: middlewares.traefik.io
+          displayName: Middleware
+          description: Middleware is the CRD implementation of a Traefik Middleware
+        - kind: MiddlewareTCP
+          version: v1alpha1
+          name: middlewaretcps.traefik.io
+          displayName: MiddlewareTCP
+          description: MiddlewareTCP is the CRD implementation of a Traefik TCP middleware
+        - kind: ServersTransport
+          version: v1alpha1
+          name: serverstransports.traefik.io
+          displayName: ServersTransport
+          description: ServersTransport is the CRD implementation of a ServersTransport
+        - kind: ServersTransportTCP
+          version: v1alpha1
+          name: serverstransporttcps.traefik.io
+          displayName: ServersTransportTCP
+          description: ServersTransportTCP is the CRD implementation of a TCPServersTransport
+        - kind: TLSOption
+          version: v1alpha1
+          name: tlsoptions.traefik.io
+          displayName: TLSOption
+          description: >-
+            TLSOption is the CRD implementation of a Traefik TLS Option, allowing to
+            configure some parameters of the TLS connection
+        - kind: TLSStore
+          version: v1alpha1
+          name: tlsstores.traefik.io
+          displayName: TLSStore
+          description: TLSStore is the CRD implementation of a Traefik TLS Store
+        - kind: TraefikService
+          version: v1alpha1
+          name: traefikservices.traefik.io
+          displayName: TraefikService
+          description: TraefikService is the CRD implementation of a Traefik Service
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://traefik.io
+        - name: Upstream repository
+          url: https://github.com/traefik/traefik
+        - name: >-
+            Upstream CRD source
+            (docs/content/reference/dynamic-configuration/kubernetes-crd-definition-v1.yml)
+          url: >-
+            https://github.com/traefik/traefik/tree/v3.8.1/docs/content/reference/dynamic-configuration/kubernetes-crd-definition-v1.yml
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/traefik-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b
+      helm.dsohqlab.com/upstream-repo: https://github.com/traefik/traefik
+      helm.dsohqlab.com/upstream-tag: v3.8.1
+    apiVersion: v2
+    appVersion: 3.8.1
+    created: "2026-12-08T14:56:10.525233689Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Traefik
+      Proxy (IngressRoutes, Middlewares, TLS options, transports)
+    digest: a12e2eef62d4324e72db9793f800595cb3c34a304cf3313ccd3975928db7608c
+    home: https://traefik.io
+    icon: https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefikproxy-icon-color.png
+    keywords:
+    - crds
+    - traefik
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: traefik-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/traefik/traefik
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/traefik-crds-3.8.1/traefik-crds-3.8.1.tgz
+    version: 3.8.1
   - annotations:
       artifacthub.io/changes: |
         - Initial release, CRDs from upstream v3.7.19
@@ -2264,4 +2561,4 @@ entries:
     urls:
     - https://github.com/dsohqlab/helm-charts/releases/download/vertical-pod-autoscaler-crds-1.8.1/vertical-pod-autoscaler-crds-1.8.1.tgz
     version: 1.8.1
-generated: "2026-11-19T15:43:41.667463409Z"
+generated: "2026-12-08T14:56:10.525268831Z"
