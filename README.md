@@ -6,17 +6,22 @@ DevSecOps HQ Lab Helm Chart Repository. This repository hosts standalone CustomR
 
 | Chart | Version | App Version | Description |
 | --- | --- | --- | --- |
-| [aws-load-balancer-controller-crds](charts/aws-load-balancer-controller-crds) | `3.7.1` | `3.7.1` | A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer Controller |
-| [cert-manager-crds](charts/cert-manager-crds) | `1.21.3` | `1.21.3` | A Helm chart to install the CustomResourceDefinitions for cert-manager (certificates, issuers, ACME orders and challenges) |
-| [cilium-crds](charts/cilium-crds) | `1.20.5` | `1.20.5` | A Helm chart to install the CustomResourceDefinitions for Cilium (cilium.io v2 and v2alpha1) |
+| [aws-load-balancer-controller-crds](charts/aws-load-balancer-controller-crds) | `3.8.0` | `3.8.0` | A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer Controller |
+| [cert-manager-crds](charts/cert-manager-crds) | `1.22.0` | `1.22.0` | A Helm chart to install the CustomResourceDefinitions for cert-manager (certificates, issuers, ACME orders and challenges) |
+| [cilium-crds](charts/cilium-crds) | `1.20.6` | `1.20.6` | A Helm chart to install the CustomResourceDefinitions for Cilium (cilium.io v2 and v2alpha1) |
+| [cloudflared](charts/cloudflared) | `0.1.0` | `0.1.0` | A Helm chart to install the Cloudflare Tunnel connector Deployment (HPA, VPA, ServiceMonitor/PodMonitor) |
+| [cluster-api-crds](charts/cluster-api-crds) | `1.15.1` | `1.15.1` | A Helm chart to install the CustomResourceDefinitions for Cluster API core (clusters, machines, ClusterClass, IPAM, runtime extensions) |
 | [external-dns-crds](charts/external-dns-crds) | `0.24.0` | `0.24.0` | A Helm chart to install the CustomResourceDefinitions for ExternalDNS (DNSEndpoint, DNSRecord) |
-| [external-secrets-crds](charts/external-secrets-crds) | `2.15.0` | `2.15.0` | A Helm chart to install the CustomResourceDefinitions for External Secrets Operator (stores, external/push secrets, generators) |
+| [external-secrets-crds](charts/external-secrets-crds) | `3.0.0` | `3.0.0` | A Helm chart to install the CustomResourceDefinitions for External Secrets Operator (stores, external/push secrets, generators) |
 | [external-snapshotter-crds](charts/external-snapshotter-crds) | `8.7.1` | `8.7.1` | A Helm chart to install the CustomResourceDefinitions for the Kubernetes CSI external-snapshotter (VolumeSnapshot and VolumeGroupSnapshot APIs) |
-| [gateway-api-crds](charts/gateway-api-crds) | `1.7.0` | `1.7.0` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, standard channel |
-| [gateway-api-exp-crds](charts/gateway-api-exp-crds) | `1.7.0` | `1.7.0` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, experimental channel |
+| [gateway-api-crds](charts/gateway-api-crds) | `1.7.1` | `1.7.1` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, standard channel |
+| [gateway-api-exp-crds](charts/gateway-api-exp-crds) | `1.7.1` | `1.7.1` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, experimental channel |
 | [kyverno-crds](charts/kyverno-crds) | `1.20.0` | `1.20.0` | A Helm chart to install the CustomResourceDefinitions for Kyverno (policies, CEL policies, exceptions, policy reports) |
+| [node-local-dns](charts/node-local-dns) | `0.1.0` | `0.1.0` | A Helm chart to install the NodeLocal DNSCache DaemonSet (iptables, link-local or Cilium redirect modes; PodMonitor/PrometheusRule) |
+| [prometheus-operator-crds](charts/prometheus-operator-crds) | `0.96.0` | `0.96.0` | A Helm chart to install the CustomResourceDefinitions for Prometheus Operator (Prometheus, Alertmanager, ServiceMonitor, PodMonitor, PrometheusRule and related monitoring.coreos.com resources) |
 | [secrets-store-csi-driver-crds](charts/secrets-store-csi-driver-crds) | `1.6.2` | `1.6.2` | A Helm chart to install the CustomResourceDefinitions for Secrets Store CSI driver for Kubernetes secrets |
-| [traefik-crds](charts/traefik-crds) | `3.8.1` | `3.8.1` | A Helm chart to install the CustomResourceDefinitions for Traefik Proxy (IngressRoutes, Middlewares, TLS options, transports) |
+| [traefik-crds](charts/traefik-crds) | `3.8.3` | `3.8.3` | A Helm chart to install the CustomResourceDefinitions for Traefik Proxy (IngressRoutes, Middlewares, TLS options, transports) |
+| [velero-crds](charts/velero-crds) | `1.91.0` | `1.91.0` | A Helm chart to install the CustomResourceDefinitions for Velero (backups, restores, schedules, locations, data movers) |
 | [vertical-pod-autoscaler-crds](charts/vertical-pod-autoscaler-crds) | `1.8.1` | `1.8.1` | A Helm chart to install the CustomResourceDefinitions for the Kubernetes Vertical Pod Autoscaler (VerticalPodAutoscaler, checkpoints) |
 
 ## Usage

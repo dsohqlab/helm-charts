@@ -1,0 +1,14 @@
+values:
+  mode: linkLocal
+  kubeLinter:
+    annotations: true
+  metrics:
+    podMonitor:
+      enabled: true
+      interval: 30s
+      labels:
+        release: kube-prometheus-stack
+      relabelings:
+        - action: replace
+          targetLabel: cluster
+          replacement: prod

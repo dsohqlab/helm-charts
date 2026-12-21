@@ -5,8 +5,8 @@ description: >-
   A Helm chart to install the CustomResourceDefinitions for External Secrets
   Operator (stores, external/push secrets, generators)
 type: application
-version: 2.15.0
-appVersion: 2.15.0
+version: 3.0.0
+appVersion: 3.0.0
 kubeVersion: ">=1.25.0-0"
 home: https://external-secrets.io
 icon: >-
@@ -181,13 +181,13 @@ annotations:
       url: https://github.com/external-secrets/external-secrets
     - name: Upstream CRD source (config/crds/bases)
       url: >-
-        https://github.com/external-secrets/external-secrets/tree/v2.15.0/config/crds/bases
+        https://github.com/external-secrets/external-secrets/tree/v3.0.0/config/crds/bases
     - name: Chart source
       url: https://github.com/dsohqlab/helm-charts/tree/main/charts/external-secrets-crds
     - name: Verify signature and attestations
       url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
   helm.dsohqlab.com/upstream-repo: https://github.com/external-secrets/external-secrets
-  helm.dsohqlab.com/upstream-tag: v2.15.0
-  helm.dsohqlab.com/upstream-commit: b872cf4b508f98af6dd9f2ced39c183438ce8f0d
+  helm.dsohqlab.com/upstream-tag: v3.0.0
+  helm.dsohqlab.com/upstream-commit: 64eaa86d7dbd48942be347fc0f960e475b0c638b
   artifacthub.io/changes: |
-    - Initial release, CRDs from upstream v2.15.0
+    - Initial release, CRDs from upstream v3.0.0

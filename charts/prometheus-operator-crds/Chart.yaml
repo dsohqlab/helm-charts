@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=https://json.schemastore.org/chart.json
+apiVersion: v2
+name: prometheus-operator-crds
+description: >-
+  A Helm chart to install the CustomResourceDefinitions for Prometheus Operator
+  (Prometheus, Alertmanager, ServiceMonitor, PodMonitor, PrometheusRule and related
+  monitoring.coreos.com resources)
+type: application
+version: 0.96.0
+appVersion: 0.96.0
+kubeVersion: ">=1.25.0-0"
+home: https://prometheus-operator.dev
+icon: >-
+  https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg
+sources:
+- https://github.com/dsohqlab/helm-charts
+- https://github.com/prometheus-operator/prometheus-operator
+keywords:
+- crds
+- prometheus-operator
+maintainers:
+- name: dsohqlab
+  url: https://github.com/dsohqlab
+annotations:
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/crds: |
+    - kind: AlertmanagerConfig
+      version: v1alpha1
+      name: alertmanagerconfigs.monitoring.coreos.com
+      displayName: AlertmanagerConfig
+      description: >-
+        AlertmanagerConfig configures the Prometheus Alertmanager, specifying how
+        alerts should be grouped, inhibited and notified to external systems.
+    - kind: Alertmanager
+      version: v1
+      name: alertmanagers.monitoring.coreos.com
+      displayName: Alertmanager
+      description: >-
+        The `Alertmanager` custom resource definition (CRD) defines a desired
+        [Alertmanager](https://prometheus.io/docs/alerting) setup to run in a Kubernetes cluster
+    - kind: PodMonitor
+      version: v1
+      name: podmonitors.monitoring.coreos.com
+      displayName: PodMonitor
+      description: >-
+        The `PodMonitor` custom resource definition (CRD) defines how `Prometheus` and
+        `PrometheusAgent` can scrape metrics from a group of pods
+    - kind: Probe
+      version: v1
+      name: probes.monitoring.coreos.com
+      displayName: Probe
+      description: >-
+        The `Probe` custom resource definition (CRD) defines how to scrape metrics from
+        prober exporters such as the [blackbox
+        exporter](https://github.com/prometheus/blackbox_exporter)
+    - kind: PrometheusAgent
+      version: v1alpha1
+      name: prometheusagents.monitoring.coreos.com
+      displayName: PrometheusAgent
+      description: >-
+        The `PrometheusAgent` custom resource definition (CRD) defines a desired
+        [Prometheus Agent](https://prometheus.io/blog/2021/11/16/agent/) setup to run in a
+        Kubernetes cluster
+    - kind: Prometheus
+      version: v1
+      name: prometheuses.monitoring.coreos.com
+      displayName: Prometheus
+      description: >-
+        The `Prometheus` custom resource definition (CRD) defines a desired
+        [Prometheus](https://prometheus.io/docs/prometheus) setup to run in a Kubernetes cluster
+    - kind: PrometheusRule
+      version: v1
+      name: prometheusrules.monitoring.coreos.com
+      displayName: PrometheusRule
+      description: >-
+        The `PrometheusRule` custom resource definition (CRD) defines
+        [alerting](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) and
+        [recording](https://prometheus.io/docs/promet...
+    - kind: ScrapeConfig
+      version: v1alpha1
+      name: scrapeconfigs.monitoring.coreos.com
+      displayName: ScrapeConfig
+      description: >-
+        ScrapeConfig defines a namespaced Prometheus scrape_config to be aggregated
+        across multiple namespaces into the Prometheus configuration.
+    - kind: ServiceMonitor
+      version: v1
+      name: servicemonitors.monitoring.coreos.com
+      displayName: ServiceMonitor
+      description: >-
+        The `ServiceMonitor` custom resource definition (CRD) defines how `Prometheus`
+        and `PrometheusAgent` can scrape metrics from a group of services
+    - kind: ThanosRuler
+      version: v1
+      name: thanosrulers.monitoring.coreos.com
+      displayName: ThanosRuler
+      description: >-
+        The `ThanosRuler` custom resource definition (CRD) defines a desired [Thanos
+        Ruler](https://github.com/thanos-io/thanos/blob/main/docs/components/rule.md) setup
+        to run in a Kubernetes cluster
+  artifacthub.io/links: |
+    - name: Upstream project
+      url: https://prometheus-operator.dev
+    - name: Upstream repository
+      url: https://github.com/prometheus-operator/prometheus-operator
+    - name: Upstream CRD source (example/prometheus-operator-crd)
+      url: >-
+        https://github.com/prometheus-operator/prometheus-operator/tree/v0.96.0/example/prometheus-operator-crd
+    - name: Chart source
+      url: >-
+        https://github.com/dsohqlab/helm-charts/tree/main/charts/prometheus-operator-crds
+    - name: Verify signature and attestations
+      url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+  helm.dsohqlab.com/upstream-repo: https://github.com/prometheus-operator/prometheus-operator
+  helm.dsohqlab.com/upstream-tag: v0.96.0
+  helm.dsohqlab.com/upstream-commit: 58a89e91664749654874a06d26cb654755efb48e
+  artifacthub.io/changes: |
+    - Initial release, CRDs from upstream v0.96.0

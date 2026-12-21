@@ -3,7 +3,7 @@
 A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer Controller.
 
 CRDs are copied verbatim from [kubernetes-sigs/aws-load-balancer-controller](https://github.com/kubernetes-sigs/aws-load-balancer-controller)
-at tag [`v3.7.1`](https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.7.1) (commit `b968b86112b7202ea8cf1e43198fb0bce09cc9ba`),
+at tag [`v3.8.0`](https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.8.0) (commit `970f67cb772fed0eed3c312bc8f016d79f614079`),
 path(s) `config/crd/bases`, and rendered as regular Helm templates so that
 `helm upgrade` updates them (Helm's own `crds/` directory never upgrades).
 

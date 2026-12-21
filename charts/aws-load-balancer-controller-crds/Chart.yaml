@@ -5,8 +5,8 @@ description: >-
   A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer
   Controller
 type: application
-version: 3.7.1
-appVersion: 3.7.1
+version: 3.8.0
+appVersion: 3.8.0
 kubeVersion: ">=1.25.0-0"
 home: https://kubernetes-sigs.github.io/aws-load-balancer-controller
 icon: >-
@@ -45,14 +45,14 @@ annotations:
       url: https://github.com/kubernetes-sigs/aws-load-balancer-controller
     - name: Upstream CRD source (config/crd/bases)
       url: >-
-        https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.7.1/config/crd/bases
+        https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.8.0/config/crd/bases
     - name: Chart source
       url: >-
         https://github.com/dsohqlab/helm-charts/tree/main/charts/aws-load-balancer-controller-crds
     - name: Verify signature and attestations
       url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
   helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/aws-load-balancer-controller
-  helm.dsohqlab.com/upstream-tag: v3.7.1
-  helm.dsohqlab.com/upstream-commit: b968b86112b7202ea8cf1e43198fb0bce09cc9ba
+  helm.dsohqlab.com/upstream-tag: v3.8.0
+  helm.dsohqlab.com/upstream-commit: 970f67cb772fed0eed3c312bc8f016d79f614079
   artifacthub.io/changes: |
-    - Initial release, CRDs from upstream v3.7.1
+    - Initial release, CRDs from upstream v3.8.0
