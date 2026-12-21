@@ -6,17 +6,22 @@ DevSecOps HQ Lab Helm Chart Repository. This repository hosts standalone CustomR
 
 | Chart | Version | App Version | Description |
 | --- | --- | --- | --- |
-| `aws-load-balancer-controller-crds` | `3.7.1` | `3.7.1` | A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer Controller |
-| `cert-manager-crds` | `1.21.3` | `1.21.3` | A Helm chart to install the CustomResourceDefinitions for cert-manager (certificates, issuers, ACME orders and challenges) |
-| `cilium-crds` | `1.20.5` | `1.20.5` | A Helm chart to install the CustomResourceDefinitions for Cilium (cilium.io v2 and v2alpha1) |
+| `aws-load-balancer-controller-crds` | `3.8.0` | `3.8.0` | A Helm chart to install the CustomResourceDefinitions for AWS Load Balancer Controller |
+| `cert-manager-crds` | `1.22.0` | `1.22.0` | A Helm chart to install the CustomResourceDefinitions for cert-manager (certificates, issuers, ACME orders and challenges) |
+| `cilium-crds` | `1.20.6` | `1.20.6` | A Helm chart to install the CustomResourceDefinitions for Cilium (cilium.io v2 and v2alpha1) |
+| `cloudflared` | `0.1.0` | `2026.12.2` | Cloudflare Tunnel connector (cloudflared) running as a hardened, highly available Deployment |
+| `cluster-api-crds` | `1.15.1` | `1.15.1` | A Helm chart to install the CustomResourceDefinitions for Cluster API core (clusters, machines, ClusterClass, IPAM, runtime extensions) |
 | `external-dns-crds` | `0.24.0` | `0.24.0` | A Helm chart to install the CustomResourceDefinitions for ExternalDNS (DNSEndpoint, DNSRecord) |
-| `external-secrets-crds` | `2.15.0` | `2.15.0` | A Helm chart to install the CustomResourceDefinitions for External Secrets Operator (stores, external/push secrets, generators) |
+| `external-secrets-crds` | `3.0.0` | `3.0.0` | A Helm chart to install the CustomResourceDefinitions for External Secrets Operator (stores, external/push secrets, generators) |
 | `external-snapshotter-crds` | `8.7.1` | `8.7.1` | A Helm chart to install the CustomResourceDefinitions for the Kubernetes CSI external-snapshotter (VolumeSnapshot and VolumeGroupSnapshot APIs) |
-| `gateway-api-crds` | `1.7.0` | `1.7.0` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, standard channel |
-| `gateway-api-exp-crds` | `1.7.0` | `1.7.0` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, experimental channel |
+| `gateway-api-crds` | `1.7.1` | `1.7.1` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, standard channel |
+| `gateway-api-exp-crds` | `1.7.1` | `1.7.1` | A Helm chart to install the CustomResourceDefinitions for Kubernetes Gateway API, experimental channel |
 | `kyverno-crds` | `1.20.0` | `1.20.0` | A Helm chart to install the CustomResourceDefinitions for Kyverno (policies, CEL policies, exceptions, policy reports) |
+| `node-local-dns` | `0.1.0` | `1.27.1` | NodeLocal DNSCache (node-cache) DaemonSet in iptables, link-local or Cilium Local Redirect Policy mode, with a Corefile that resolves the cluster domain out of the box |
+| `prometheus-operator-crds` | `0.96.0` | `0.96.0` | A Helm chart to install the CustomResourceDefinitions for Prometheus Operator (Prometheus, Alertmanager, ServiceMonitor, PodMonitor, PrometheusRule and related monitoring.coreos.com resources) |
 | `secrets-store-csi-driver-crds` | `1.6.2` | `1.6.2` | A Helm chart to install the CustomResourceDefinitions for Secrets Store CSI driver for Kubernetes secrets |
-| `traefik-crds` | `3.8.1` | `3.8.1` | A Helm chart to install the CustomResourceDefinitions for Traefik Proxy (IngressRoutes, Middlewares, TLS options, transports) |
+| `traefik-crds` | `3.8.3` | `3.8.3` | A Helm chart to install the CustomResourceDefinitions for Traefik Proxy (IngressRoutes, Middlewares, TLS options, transports) |
+| `velero-crds` | `1.19.0` | `1.19.0` | A Helm chart to install the CustomResourceDefinitions for Velero (backups, restores, schedules, locations, data movers) |
 | `vertical-pod-autoscaler-crds` | `1.8.1` | `1.8.1` | A Helm chart to install the CustomResourceDefinitions for the Kubernetes Vertical Pod Autoscaler (VerticalPodAutoscaler, checkpoints) |
 
 ## Usage
