@@ -3,6 +3,65 @@ entries:
   aws-load-balancer-controller-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v3.8.0
+      artifacthub.io/crds: |
+        - kind: ALBTargetControlConfig
+          version: v1beta1
+          name: albtargetcontrolconfigs.elbv2.k8s.aws
+          displayName: ALBTargetControlConfig
+          description: ALBTargetControlConfig is the Schema for the albtargetcontrolconfigs API
+        - kind: IngressClassParams
+          version: v1beta1
+          name: ingressclassparams.elbv2.k8s.aws
+          displayName: IngressClassParams
+          description: IngressClassParams is the Schema for the IngressClassParams API
+        - kind: TargetGroupBinding
+          version: v1beta1
+          name: targetgroupbindings.elbv2.k8s.aws
+          displayName: TargetGroupBinding
+          description: TargetGroupBinding is the Schema for the TargetGroupBinding API
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://kubernetes-sigs.github.io/aws-load-balancer-controller
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/aws-load-balancer-controller
+        - name: Upstream CRD source (config/crd/bases)
+          url: >-
+            https://github.com/kubernetes-sigs/aws-load-balancer-controller/tree/v3.8.0/config/crd/bases
+        - name: Chart source
+          url: >-
+            https://github.com/dsohqlab/helm-charts/tree/main/charts/aws-load-balancer-controller-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 970f67cb772fed0eed3c312bc8f016d79f614079
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/aws-load-balancer-controller
+      helm.dsohqlab.com/upstream-tag: v3.8.0
+    apiVersion: v2
+    appVersion: 3.8.0
+    created: "2026-12-21T12:48:15.938401043Z"
+    description: A Helm chart to install the CustomResourceDefinitions for AWS Load
+      Balancer Controller
+    digest: a31dcdf7709549056b3b3086646690d420de3f0ec3dade2e16bb8106317c6832
+    home: https://kubernetes-sigs.github.io/aws-load-balancer-controller
+    icon: https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/assets/images/aws_load_balancer_icon.svg
+    keywords:
+    - crds
+    - aws-load-balancer-controller
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: aws-load-balancer-controller-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/aws-load-balancer-controller
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/aws-load-balancer-controller-crds-3.8.0/aws-load-balancer-controller-crds-3.8.0.tgz
+    version: 3.8.0
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v3.7.1
       artifacthub.io/crds: |
         - kind: ALBTargetControlConfig
@@ -181,6 +240,87 @@ entries:
   cert-manager-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.22.0
+      artifacthub.io/crds: |
+        - kind: CertificateRequest
+          version: v1
+          name: certificaterequests.cert-manager.io
+          displayName: CertificateRequest
+          description: >-
+            A CertificateRequest is used to request a signed certificate from one of the
+            configured issuers
+        - kind: Certificate
+          version: v1
+          name: certificates.cert-manager.io
+          displayName: Certificate
+          description: >-
+            A Certificate resource should be created to ensure an up to date and signed
+            X.509 certificate is stored in the Kubernetes Secret resource named in
+            `spec.secretName`
+        - kind: Challenge
+          version: v1
+          name: challenges.acme.cert-manager.io
+          displayName: Challenge
+          description: Challenge is a type to represent a Challenge request with an ACME server
+        - kind: ClusterIssuer
+          version: v1
+          name: clusterissuers.cert-manager.io
+          displayName: ClusterIssuer
+          description: >-
+            A ClusterIssuer represents a certificate issuing authority which can be
+            referenced as part of `issuerRef` fields
+        - kind: Issuer
+          version: v1
+          name: issuers.cert-manager.io
+          displayName: Issuer
+          description: >-
+            An Issuer represents a certificate issuing authority which can be referenced as
+            part of `issuerRef` fields
+        - kind: Order
+          version: v1
+          name: orders.acme.cert-manager.io
+          displayName: Order
+          description: Order is a type to represent an Order with an ACME server
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://cert-manager.io
+        - name: Upstream repository
+          url: https://github.com/cert-manager/cert-manager
+        - name: Upstream CRD source (deploy/crds)
+          url: https://github.com/cert-manager/cert-manager/tree/v1.22.0/deploy/crds
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/cert-manager-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 33474b711d73750e9b912e0a4f5daf22cb9aff4d
+      helm.dsohqlab.com/upstream-repo: https://github.com/cert-manager/cert-manager
+      helm.dsohqlab.com/upstream-tag: v1.22.0
+    apiVersion: v2
+    appVersion: 1.22.0
+    created: "2026-12-21T12:48:16.256704736Z"
+    description: A Helm chart to install the CustomResourceDefinitions for cert-manager
+      (certificates, issuers, ACME orders and challenges)
+    digest: 3ddb6009ce351124a1012ced0322a621b36a3f837058d51ae63f45fe6e9bb1ea
+    home: https://cert-manager.io
+    icon: https://raw.githubusercontent.com/cert-manager/cert-manager/master/logo/logo.svg
+    keywords:
+    - crds
+    - cert-manager
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: cert-manager-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/cert-manager/cert-manager
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/cert-manager-crds-1.22.0/cert-manager-crds-1.22.0.tgz
+    version: 1.22.0
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v1.21.3
       artifacthub.io/crds: |
         - kind: CertificateRequest
@@ -261,6 +401,176 @@ entries:
     - https://github.com/dsohqlab/helm-charts/releases/download/cert-manager-crds-1.21.3/cert-manager-crds-1.21.3.tgz
     version: 1.21.3
   cilium-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.20.6
+      artifacthub.io/crds: |
+        - kind: CiliumBGPAdvertisement
+          version: v2
+          name: ciliumbgpadvertisements.cilium.io
+          displayName: CiliumBGPAdvertisement
+          description: CiliumBGPAdvertisement is the Schema for the ciliumbgpadvertisements API
+        - kind: CiliumBGPClusterConfig
+          version: v2
+          name: ciliumbgpclusterconfigs.cilium.io
+          displayName: CiliumBGPClusterConfig
+          description: CiliumBGPClusterConfig is the Schema for the CiliumBGPClusterConfig API
+        - kind: CiliumBGPNodeConfigOverride
+          version: v2
+          name: ciliumbgpnodeconfigoverrides.cilium.io
+          displayName: CiliumBGPNodeConfigOverride
+          description: >-
+            CiliumBGPNodeConfigOverride specifies configuration overrides for a
+            CiliumBGPNodeConfig
+        - kind: CiliumBGPNodeConfig
+          version: v2
+          name: ciliumbgpnodeconfigs.cilium.io
+          displayName: CiliumBGPNodeConfig
+          description: CiliumBGPNodeConfig is node local configuration for BGP agent
+        - kind: CiliumBGPPeerConfig
+          version: v2
+          name: ciliumbgppeerconfigs.cilium.io
+          displayName: CiliumBGPPeerConfig
+          description: CiliumBGPPeerConfig custom resource
+        - kind: CiliumCIDRGroup
+          version: v2
+          name: ciliumcidrgroups.cilium.io
+          displayName: CiliumCIDRGroup
+          description: "CiliumCIDRGroup is a list of external CIDRs (i.e: CIDRs selecting peers outside the clusters) that can be referenced as a single entity from CiliumNetworkPolicies."
+        - kind: CiliumClusterwideEnvoyConfig
+          version: v2
+          name: ciliumclusterwideenvoyconfigs.cilium.io
+          displayName: CiliumClusterwideEnvoyConfig
+          description: CiliumClusterwideEnvoyConfig custom resource
+        - kind: CiliumClusterwideNetworkPolicy
+          version: v2
+          name: ciliumclusterwidenetworkpolicies.cilium.io
+          displayName: CiliumClusterwideNetworkPolicy
+          description: >-
+            CiliumClusterwideNetworkPolicy is a Kubernetes third-party resource with an
+            modified version of CiliumNetworkPolicy which is cluster scoped rather than
+            namespace scoped.
+        - kind: CiliumDatapathPlugin
+          version: v2alpha1
+          name: ciliumdatapathplugins.cilium.io
+          displayName: CiliumDatapathPlugin
+          description: >-
+            A CiliumDatapathPlugin registers a datapath plugin with Cilium and contains
+            information about its status and how Cilium should interact with it.
+        - kind: CiliumEgressGatewayPolicy
+          version: v2
+          name: ciliumegressgatewaypolicies.cilium.io
+          displayName: CiliumEgressGatewayPolicy
+          description: CiliumEgressGatewayPolicy custom resource
+        - kind: CiliumEndpoint
+          version: v2
+          name: ciliumendpoints.cilium.io
+          displayName: CiliumEndpoint
+          description: CiliumEndpoint is the status of a Cilium policy rule.
+        - kind: CiliumEndpointSlice
+          version: v2alpha1
+          name: ciliumendpointslices.cilium.io
+          displayName: CiliumEndpointSlice
+          description: CiliumEndpointSlice contains a group of CoreCiliumendpoints.
+        - kind: CiliumEnvoyConfig
+          version: v2
+          name: ciliumenvoyconfigs.cilium.io
+          displayName: CiliumEnvoyConfig
+          description: CiliumEnvoyConfig custom resource
+        - kind: CiliumGatewayClassConfig
+          version: v2alpha1
+          name: ciliumgatewayclassconfigs.cilium.io
+          displayName: CiliumGatewayClassConfig
+          description: >-
+            CiliumGatewayClassConfig is a Kubernetes third-party resource which is used to
+            configure Gateways owned by GatewayClass.
+        - kind: CiliumIdentity
+          version: v2
+          name: ciliumidentities.cilium.io
+          displayName: CiliumIdentity
+          description: CiliumIdentity is a CRD that represents an identity managed by Cilium
+        - kind: CiliumL2AnnouncementPolicy
+          version: v2alpha1
+          name: ciliuml2announcementpolicies.cilium.io
+          displayName: CiliumL2AnnouncementPolicy
+          description: >-
+            CiliumL2AnnouncementPolicy is a Kubernetes third-party resource which is used
+            to defined which nodes should announce what services on the L2 network.
+        - kind: CiliumLoadBalancerIPPool
+          version: v2
+          name: ciliumloadbalancerippools.cilium.io
+          displayName: CiliumLoadBalancerIPPool
+          description: >-
+            CiliumLoadBalancerIPPool is a Kubernetes third-party resource which is used to
+            defined pools of IPs which the operator can use to allocate and advertise IPs for
+            Services of type LoadBalancer.
+        - kind: CiliumLocalRedirectPolicy
+          version: v2
+          name: ciliumlocalredirectpolicies.cilium.io
+          displayName: CiliumLocalRedirectPolicy
+          description: >-
+            CiliumLocalRedirectPolicy is a Kubernetes Custom Resource that contains a
+            specification to redirect traffic locally within a node.
+        - kind: CiliumNetworkPolicy
+          version: v2
+          name: ciliumnetworkpolicies.cilium.io
+          displayName: CiliumNetworkPolicy
+          description: >-
+            CiliumNetworkPolicy is a Kubernetes third-party resource with an extended
+            version of NetworkPolicy.
+        - kind: CiliumNodeConfig
+          version: v2
+          name: ciliumnodeconfigs.cilium.io
+          displayName: CiliumNodeConfig
+          description: CiliumNodeConfig is a list of configuration key-value pairs
+        - kind: CiliumNode
+          version: v2
+          name: ciliumnodes.cilium.io
+          displayName: CiliumNode
+          description: CiliumNode represents a node managed by Cilium
+        - kind: CiliumPodIPPool
+          version: v2alpha1
+          name: ciliumpodippools.cilium.io
+          displayName: CiliumPodIPPool
+          description: CiliumPodIPPool defines an IP pool that can be used for pooled IPAM (i.e
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://cilium.io
+        - name: Upstream repository
+          url: https://github.com/cilium/cilium
+        - name: Upstream CRD source (pkg/k8s/apis/cilium.io/client/crds)
+          url: https://github.com/cilium/cilium/tree/v1.20.6/pkg/k8s/apis/cilium.io/client/crds
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/cilium-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 377d3a6afa357478bf7cabc31ffd86cbc68dab3b
+      helm.dsohqlab.com/upstream-repo: https://github.com/cilium/cilium
+      helm.dsohqlab.com/upstream-tag: v1.20.6
+    apiVersion: v2
+    appVersion: 1.20.6
+    created: "2026-12-21T12:48:16.637239182Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Cilium
+      (cilium.io v2 and v2alpha1)
+    digest: 72b0d6e64dd4efb131f7987ec274867165d5493bcd9f9122560c222015a8d1d0
+    home: https://cilium.io
+    icon: https://raw.githubusercontent.com/cilium/cilium/main/Documentation/images/logo-solo.svg
+    keywords:
+    - crds
+    - cilium
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: cilium-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/cilium/cilium
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/cilium-crds-1.20.6/cilium-crds-1.20.6.tgz
+    version: 1.20.6
   - annotations:
       artifacthub.io/changes: |
         - Initial release, CRDs from upstream v1.20.5
@@ -601,6 +911,157 @@ entries:
     urls:
     - https://github.com/dsohqlab/helm-charts/releases/download/cilium-crds-1.20.4/cilium-crds-1.20.4.tgz
     version: 1.20.4
+  cloudflared:
+  - annotations:
+      artifacthub.io/images: |
+        - name: cloudflared
+          image: docker.io/cloudflare/cloudflared:2026.12.2@sha256:dc11db6ef602e6817b15649c3273ed7f468119fbe90d2879bcac2d2b5b52cf8a
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |-
+        - name: Upstream project
+          url: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+        - name: Upstream repository
+          url: https://github.com/cloudflare/cloudflared
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/cloudflared
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+    apiVersion: v2
+    appVersion: 2026.12.2
+    created: "2026-12-21T12:48:16.887625726Z"
+    description: Cloudflare Tunnel connector (cloudflared) running as a hardened,
+      highly available Deployment
+    digest: 46c4a3cb4537ab553f7ce2c3651738661dcd22f2eeb7f623885cf8d128bf8917
+    home: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+    icon: https://avatars.githubusercontent.com/u/314135?s=200
+    keywords:
+    - cloudflare
+    - cloudflared
+    - tunnel
+    - zero-trust
+    kubeVersion: '>=1.33.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: cloudflared
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/cloudflare/cloudflared
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/cloudflared-0.1.0/cloudflared-0.1.0.tgz
+    version: 0.1.0
+  cluster-api-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.15.1
+      artifacthub.io/crds: |
+        - kind: ClusterClass
+          version: v1beta2
+          name: clusterclasses.cluster.x-k8s.io
+          displayName: ClusterClass
+          description: ClusterClass is a template which can be used to create managed topologies
+        - kind: ClusterResourceSetBinding
+          version: v1beta2
+          name: clusterresourcesetbindings.addons.cluster.x-k8s.io
+          displayName: ClusterResourceSetBinding
+          description: >-
+            ClusterResourceSetBinding lists all matching ClusterResourceSets with the
+            cluster it belongs to.
+        - kind: ClusterResourceSet
+          version: v1beta2
+          name: clusterresourcesets.addons.cluster.x-k8s.io
+          displayName: ClusterResourceSet
+          description: ClusterResourceSet is the Schema for the clusterresourcesets API
+        - kind: Cluster
+          version: v1beta2
+          name: clusters.cluster.x-k8s.io
+          displayName: Cluster
+          description: Cluster is the Schema for the clusters API.
+        - kind: ExtensionConfig
+          version: v1beta2
+          name: extensionconfigs.runtime.cluster.x-k8s.io
+          displayName: ExtensionConfig
+          description: ExtensionConfig is the Schema for the ExtensionConfig API
+        - kind: IPAddressClaim
+          version: v1beta2
+          name: ipaddressclaims.ipam.cluster.x-k8s.io
+          displayName: IPAddressClaim
+          description: IPAddressClaim is the Schema for the ipaddressclaim API.
+        - kind: IPAddress
+          version: v1beta2
+          name: ipaddresses.ipam.cluster.x-k8s.io
+          displayName: IPAddress
+          description: IPAddress is the Schema for the ipaddress API.
+        - kind: MachineDeployment
+          version: v1beta2
+          name: machinedeployments.cluster.x-k8s.io
+          displayName: MachineDeployment
+          description: MachineDeployment is the Schema for the machinedeployments API.
+        - kind: MachineDrainRule
+          version: v1beta2
+          name: machinedrainrules.cluster.x-k8s.io
+          displayName: MachineDrainRule
+          description: MachineDrainRule is the Schema for the MachineDrainRule API.
+        - kind: MachineHealthCheck
+          version: v1beta2
+          name: machinehealthchecks.cluster.x-k8s.io
+          displayName: MachineHealthCheck
+          description: MachineHealthCheck is the Schema for the machinehealthchecks API.
+        - kind: MachinePool
+          version: v1beta2
+          name: machinepools.cluster.x-k8s.io
+          displayName: MachinePool
+          description: MachinePool is the Schema for the machinepools API
+        - kind: Machine
+          version: v1beta2
+          name: machines.cluster.x-k8s.io
+          displayName: Machine
+          description: Machine is the Schema for the machines API.
+        - kind: MachineSet
+          version: v1beta2
+          name: machinesets.cluster.x-k8s.io
+          displayName: MachineSet
+          description: MachineSet is the Schema for the machinesets API.
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://cluster-api.sigs.k8s.io
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/cluster-api
+        - name: Upstream CRD source (core/config/crd/bases)
+          url: >-
+            https://github.com/kubernetes-sigs/cluster-api/tree/v1.15.1/core/config/crd/bases
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/cluster-api-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: b56eefae9e83115018d55dcd0e449a9322545f92
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/cluster-api
+      helm.dsohqlab.com/upstream-tag: v1.15.1
+    apiVersion: v2
+    appVersion: 1.15.1
+    created: "2026-12-21T12:48:17.192736893Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Cluster
+      API core (clusters, machines, ClusterClass, IPAM, runtime extensions)
+    digest: 4421b316b774808bb0b8cd58254348e552ca5f66fdaf01149960ea799021a282
+    home: https://cluster-api.sigs.k8s.io
+    icon: https://raw.githubusercontent.com/kubernetes-sigs/cluster-api/main/docs/logos/kubernetes-cluster-logos_final-02.svg
+    keywords:
+    - crds
+    - cluster-api
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: cluster-api-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/cluster-api
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/cluster-api-crds-1.15.1/cluster-api-crds-1.15.1.tgz
+    version: 1.15.1
   external-dns-crds:
   - annotations:
       artifacthub.io/changes: |
@@ -657,6 +1118,200 @@ entries:
     - https://github.com/dsohqlab/helm-charts/releases/download/external-dns-crds-0.24.0/external-dns-crds-0.24.0.tgz
     version: 0.24.0
   external-secrets-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v3.0.0
+      artifacthub.io/crds: |
+        - kind: ACRAccessToken
+          version: v1alpha1
+          name: acraccesstokens.generators.external-secrets.io
+          displayName: ACRAccessToken
+          description: >-
+            ACRAccessToken returns an Azure Container Registry token that can be used for
+            pushing/pulling images
+        - kind: BeyondtrustWorkloadCredentialsDynamicSecret
+          version: v1alpha1
+          name: beyondtrustworkloadcredentialsdynamicsecrets.generators.external-secrets.io
+          displayName: BeyondtrustWorkloadCredentialsDynamicSecret
+          description: >-
+            BeyondtrustWorkloadCredentialsDynamicSecret represents a generator that
+            requests dynamic credentials from BeyondTrust Workload Credentials
+        - kind: CloudsmithAccessToken
+          version: v1alpha1
+          name: cloudsmithaccesstokens.generators.external-secrets.io
+          displayName: CloudsmithAccessToken
+          description: >-
+            CloudsmithAccessToken generates Cloudsmith access token using OIDC
+            authentication
+        - kind: ClusterExternalSecret
+          version: v1
+          name: clusterexternalsecrets.external-secrets.io
+          displayName: ClusterExternalSecret
+          description: ClusterExternalSecret is the Schema for the clusterexternalsecrets API.
+        - kind: ClusterGenerator
+          version: v1alpha1
+          name: clustergenerators.generators.external-secrets.io
+          displayName: ClusterGenerator
+          description: >-
+            ClusterGenerator represents a cluster-wide generator which can be referenced as
+            part of `generatorRef` fields.
+        - kind: ClusterPushSecret
+          version: v1alpha1
+          name: clusterpushsecrets.external-secrets.io
+          displayName: ClusterPushSecret
+          description: >-
+            ClusterPushSecret is the Schema for the ClusterPushSecrets API that enables
+            cluster-wide management of pushing Kubernetes secrets to external providers.
+        - kind: ClusterSecretStore
+          version: v1
+          name: clustersecretstores.external-secrets.io
+          displayName: ClusterSecretStore
+          description: >-
+            ClusterSecretStore represents a secure external location for storing secrets,
+            which can be referenced as part of `storeRef` fields.
+        - kind: ECRAuthorizationToken
+          version: v1alpha1
+          name: ecrauthorizationtokens.generators.external-secrets.io
+          displayName: ECRAuthorizationToken
+          description: >-
+            ECRAuthorizationToken uses the GetAuthorizationToken API to retrieve an
+            authorization token
+        - kind: ExternalSecret
+          version: v1
+          name: externalsecrets.external-secrets.io
+          displayName: ExternalSecret
+          description: ExternalSecret is the Schema for the external-secrets API
+        - kind: Fake
+          version: v1alpha1
+          name: fakes.generators.external-secrets.io
+          displayName: Fake
+          description: Fake generator is used for testing
+        - kind: GCRAccessToken
+          version: v1alpha1
+          name: gcraccesstokens.generators.external-secrets.io
+          displayName: GCRAccessToken
+          description: >-
+            GCRAccessToken generates an GCP access token that can be used to authenticate
+            with GCR.
+        - kind: GeneratorState
+          version: v1alpha1
+          name: generatorstates.generators.external-secrets.io
+          displayName: GeneratorState
+          description: GeneratorState represents the state created and managed by a generator resource.
+        - kind: GithubAccessToken
+          version: v1alpha1
+          name: githubaccesstokens.generators.external-secrets.io
+          displayName: GithubAccessToken
+          description: GithubAccessToken generates ghs_ accessToken
+        - kind: GitlabDeployToken
+          version: v1alpha1
+          name: gitlabdeploytokens.generators.external-secrets.io
+          displayName: GitlabDeployToken
+          description: GitlabDeployToken generates a GitLab deploy token.
+        - kind: Grafana
+          version: v1alpha1
+          name: grafanas.generators.external-secrets.io
+          displayName: Grafana
+          description: Grafana represents a generator for Grafana service account tokens.
+        - kind: MFA
+          version: v1alpha1
+          name: mfas.generators.external-secrets.io
+          displayName: MFA
+          description: MFA generates a new TOTP token that is compliant with RFC 6238.
+        - kind: Password
+          version: v1alpha1
+          name: passwords.generators.external-secrets.io
+          displayName: Password
+          description: >-
+            Password generates a random password based on the configuration parameters in
+            spec
+        - kind: PushSecret
+          version: v1alpha1
+          name: pushsecrets.external-secrets.io
+          displayName: PushSecret
+          description: >-
+            PushSecret is the Schema for the PushSecrets API that enables pushing
+            Kubernetes secrets to external secret providers.
+        - kind: QuayAccessToken
+          version: v1alpha1
+          name: quayaccesstokens.generators.external-secrets.io
+          displayName: QuayAccessToken
+          description: QuayAccessToken generates Quay oauth token for pulling/pushing images
+        - kind: SecretStore
+          version: v1
+          name: secretstores.external-secrets.io
+          displayName: SecretStore
+          description: >-
+            SecretStore represents a secure external location for storing secrets, which
+            can be referenced as part of `storeRef` fields.
+        - kind: SSHKey
+          version: v1alpha1
+          name: sshkeys.generators.external-secrets.io
+          displayName: SSHKey
+          description: SSHKey generates SSH key pairs.
+        - kind: STSSessionToken
+          version: v1alpha1
+          name: stssessiontokens.generators.external-secrets.io
+          displayName: STSSessionToken
+          description: STSSessionToken uses the GetSessionToken API to retrieve an authorization token
+        - kind: UUID
+          version: v1alpha1
+          name: uuids.generators.external-secrets.io
+          displayName: UUID
+          description: UUID generates a version 4 UUID (21061816-abbd-40ef-8985-6db0fbcbc4c4).
+        - kind: VaultDynamicSecret
+          version: v1alpha1
+          name: vaultdynamicsecrets.generators.external-secrets.io
+          displayName: VaultDynamicSecret
+          description: >-
+            VaultDynamicSecret represents a generator that can create dynamic secrets from
+            HashiCorp Vault.
+        - kind: Webhook
+          version: v1alpha1
+          name: webhooks.generators.external-secrets.io
+          displayName: Webhook
+          description: >-
+            Webhook connects to a third party API server to handle the secrets generation
+            configuration parameters in spec
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://external-secrets.io
+        - name: Upstream repository
+          url: https://github.com/external-secrets/external-secrets
+        - name: Upstream CRD source (config/crds/bases)
+          url: >-
+            https://github.com/external-secrets/external-secrets/tree/v3.0.0/config/crds/bases
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/external-secrets-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 64eaa86d7dbd48942be347fc0f960e475b0c638b
+      helm.dsohqlab.com/upstream-repo: https://github.com/external-secrets/external-secrets
+      helm.dsohqlab.com/upstream-tag: v3.0.0
+    apiVersion: v2
+    appVersion: 3.0.0
+    created: "2026-12-21T12:48:17.468092956Z"
+    description: A Helm chart to install the CustomResourceDefinitions for External
+      Secrets Operator (stores, external/push secrets, generators)
+    digest: 1ff472ff183ac87eea1515d75fed88b52b1d4180faa58327fdedf74b3cb38437
+    home: https://external-secrets.io
+    icon: https://raw.githubusercontent.com/external-secrets/external-secrets/main/assets/eso-icon.svg
+    keywords:
+    - crds
+    - external-secrets
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: external-secrets-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/external-secrets/external-secrets
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/external-secrets-crds-3.0.0/external-secrets-crds-3.0.0.tgz
+    version: 3.0.0
   - annotations:
       artifacthub.io/changes: |
         - Initial release, CRDs from upstream v2.15.0
@@ -1220,6 +1875,111 @@ entries:
   gateway-api-crds:
   - annotations:
       artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.7.1
+      artifacthub.io/crds: |
+        - kind: BackendTLSPolicy
+          version: v1
+          name: backendtlspolicies.gateway.networking.k8s.io
+          displayName: BackendTLSPolicy
+          description: >-
+            BackendTLSPolicy provides a way to configure how a Gateway connects to a
+            Backend via TLS.
+        - kind: GatewayClass
+          version: v1
+          name: gatewayclasses.gateway.networking.k8s.io
+          displayName: GatewayClass
+          description: >-
+            GatewayClass describes a class of Gateways available to the user for creating
+            Gateway resources
+        - kind: Gateway
+          version: v1
+          name: gateways.gateway.networking.k8s.io
+          displayName: Gateway
+          description: >-
+            Gateway represents an instance of a service-traffic handling infrastructure by
+            binding Listeners to a set of IP addresses
+        - kind: GRPCRoute
+          version: v1
+          name: grpcroutes.gateway.networking.k8s.io
+          displayName: GRPCRoute
+          description: GRPCRoute provides a way to route gRPC requests
+        - kind: HTTPRoute
+          version: v1
+          name: httproutes.gateway.networking.k8s.io
+          displayName: HTTPRoute
+          description: HTTPRoute provides a way to route HTTP requests
+        - kind: ListenerSet
+          version: v1
+          name: listenersets.gateway.networking.k8s.io
+          displayName: ListenerSet
+          description: >-
+            ListenerSet defines a set of additional listeners to attach to an existing
+            Gateway
+        - kind: ReferenceGrant
+          version: v1beta1
+          name: referencegrants.gateway.networking.k8s.io
+          displayName: ReferenceGrant
+          description: >-
+            ReferenceGrant identifies kinds of resources in other namespaces that are
+            trusted to reference the specified kinds of resources in the same namespace as the
+            policy
+        - kind: TCPRoute
+          version: v1
+          name: tcproutes.gateway.networking.k8s.io
+          displayName: TCPRoute
+          description: TCPRoute provides a way to route TCP requests
+        - kind: TLSRoute
+          version: v1
+          name: tlsroutes.gateway.networking.k8s.io
+          displayName: TLSRoute
+          description: >-
+            The TLSRoute resource is similar to TCPRoute, but can be configured to match
+            against TLS-specific metadata
+        - kind: UDPRoute
+          version: v1
+          name: udproutes.gateway.networking.k8s.io
+          displayName: UDPRoute
+          description: UDPRoute provides a way to route UDP traffic
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://gateway-api.sigs.k8s.io
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/gateway-api
+        - name: Upstream CRD source (config/crd)
+          url: https://github.com/kubernetes-sigs/gateway-api/tree/v1.7.1/config/crd
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/gateway-api-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 1f723f2ee5474d6d375cecabe132415ed3ad0bef
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/gateway-api
+      helm.dsohqlab.com/upstream-tag: v1.7.1
+    apiVersion: v2
+    appVersion: 1.7.1
+    created: "2026-12-21T12:48:17.79655506Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Kubernetes
+      Gateway API, standard channel
+    digest: 4af4be87e0a0772dbfe6231afef53c90e3f05cc75c94745ac0734dd255b102d9
+    home: https://gateway-api.sigs.k8s.io
+    icon: https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/main/site/assets/icons/logo.svg
+    keywords:
+    - crds
+    - gateway-api
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: gateway-api-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/gateway-api
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/gateway-api-crds-1.7.1/gateway-api-crds-1.7.1.tgz
+    version: 1.7.1
+  - annotations:
+      artifacthub.io/changes: |
         - Initial release, CRDs from upstream v1.7.0
       artifacthub.io/crds: |
         - kind: BackendTLSPolicy
@@ -1429,6 +2189,138 @@ entries:
     - https://github.com/dsohqlab/helm-charts/releases/download/gateway-api-crds-1.6.3/gateway-api-crds-1.6.3.tgz
     version: 1.6.3
   gateway-api-exp-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.7.1
+      artifacthub.io/crds: |
+        - kind: BackendTLSPolicy
+          version: v1
+          name: backendtlspolicies.gateway.networking.k8s.io
+          displayName: BackendTLSPolicy
+          description: >-
+            BackendTLSPolicy provides a way to configure how a Gateway connects to a
+            Backend via TLS.
+        - kind: GatewayClass
+          version: v1
+          name: gatewayclasses.gateway.networking.k8s.io
+          displayName: GatewayClass
+          description: >-
+            GatewayClass describes a class of Gateways available to the user for creating
+            Gateway resources
+        - kind: Gateway
+          version: v1
+          name: gateways.gateway.networking.k8s.io
+          displayName: Gateway
+          description: >-
+            Gateway represents an instance of a service-traffic handling infrastructure by
+            binding Listeners to a set of IP addresses
+        - kind: GRPCRoute
+          version: v1
+          name: grpcroutes.gateway.networking.k8s.io
+          displayName: GRPCRoute
+          description: GRPCRoute provides a way to route gRPC requests
+        - kind: HTTPRoute
+          version: v1
+          name: httproutes.gateway.networking.k8s.io
+          displayName: HTTPRoute
+          description: HTTPRoute provides a way to route HTTP requests
+        - kind: ListenerSet
+          version: v1
+          name: listenersets.gateway.networking.k8s.io
+          displayName: ListenerSet
+          description: >-
+            ListenerSet defines a set of additional listeners to attach to an existing
+            Gateway
+        - kind: ReferenceGrant
+          version: v1beta1
+          name: referencegrants.gateway.networking.k8s.io
+          displayName: ReferenceGrant
+          description: >-
+            ReferenceGrant identifies kinds of resources in other namespaces that are
+            trusted to reference the specified kinds of resources in the same namespace as the
+            policy
+        - kind: TCPRoute
+          version: v1
+          name: tcproutes.gateway.networking.k8s.io
+          displayName: TCPRoute
+          description: TCPRoute provides a way to route TCP requests
+        - kind: TLSRoute
+          version: v1
+          name: tlsroutes.gateway.networking.k8s.io
+          displayName: TLSRoute
+          description: >-
+            The TLSRoute resource is similar to TCPRoute, but can be configured to match
+            against TLS-specific metadata
+        - kind: UDPRoute
+          version: v1
+          name: udproutes.gateway.networking.k8s.io
+          displayName: UDPRoute
+          description: UDPRoute provides a way to route UDP traffic
+        - kind: XBackend
+          version: v1alpha1
+          name: xbackends.gateway.networking.x-k8s.io
+          displayName: XBackend
+          description: >-
+            XBackend is a Gateway API resource that represents a backend destination for
+            routing traffic
+        - kind: XBackendTrafficPolicy
+          version: v1alpha1
+          name: xbackendtrafficpolicies.gateway.networking.x-k8s.io
+          displayName: XBackendTrafficPolicy
+          description: >-
+            XBackendTrafficPolicy defines the configuration for how traffic to a target
+            backend should be handled.
+        - kind: XMesh
+          version: v1alpha1
+          name: xmeshes.gateway.networking.x-k8s.io
+          displayName: XMesh
+          description: XMesh defines mesh-wide characteristics of a GAMMA-compliant service mesh.
+        - kind: XTelemetryPolicy
+          version: v1alpha1
+          name: xtelemetrypolicies.gateway.networking.x-k8s.io
+          displayName: XTelemetryPolicy
+          description: >-
+            TelemetryPolicy defines a Direct Attached Policy to configure
+            telemetry/observability signals for Gateways
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://gateway-api.sigs.k8s.io
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/gateway-api
+        - name: Upstream CRD source (config/crd/experimental)
+          url: >-
+            https://github.com/kubernetes-sigs/gateway-api/tree/v1.7.1/config/crd/experimental
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/gateway-api-exp-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 1f723f2ee5474d6d375cecabe132415ed3ad0bef
+      helm.dsohqlab.com/upstream-repo: https://github.com/kubernetes-sigs/gateway-api
+      helm.dsohqlab.com/upstream-tag: v1.7.1
+    apiVersion: v2
+    appVersion: 1.7.1
+    created: "2026-12-21T12:48:18.152721266Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Kubernetes
+      Gateway API, experimental channel
+    digest: fe97b8a4d099df1a5fdd671e1a1829acc8dbfbb4fd28e2a992555d850abce1f6
+    home: https://gateway-api.sigs.k8s.io
+    icon: https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/main/site/assets/icons/logo.svg
+    keywords:
+    - crds
+    - gateway-api-exp
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: gateway-api-exp-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/gateway-api
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/gateway-api-exp-crds-1.7.1/gateway-api-exp-crds-1.7.1.tgz
+    version: 1.7.1
   - annotations:
       artifacthub.io/changes: |
         - Initial release, CRDs from upstream v1.7.0
@@ -2000,6 +2892,168 @@ entries:
     urls:
     - https://github.com/dsohqlab/helm-charts/releases/download/kyverno-crds-1.19.2/kyverno-crds-1.19.2.tgz
     version: 1.19.2
+  node-local-dns:
+  - annotations:
+      artifacthub.io/images: |
+        - name: node-cache
+          image: registry.k8s.io/dns/k8s-dns-node-cache:1.27.1@sha256:6748acde83ac08626a27a554da5364e8cac64bc950c6a1b6b939a3d27b364ae7
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |-
+        - name: Upstream project
+          url: https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/
+        - name: Upstream repository
+          url: https://github.com/kubernetes-sigs/node-local-dns
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/node-local-dns
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+    apiVersion: v2
+    appVersion: 1.27.1
+    created: "2026-12-21T12:48:18.401743665Z"
+    description: NodeLocal DNSCache (node-cache) DaemonSet in iptables, link-local
+      or Cilium Local Redirect Policy mode, with a Corefile that resolves the cluster
+      domain out of the box
+    digest: ad59943e22bf91fe796d95630980eaff816a836abfc1c2b11e60beedad21f88e
+    home: https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/
+    icon: https://avatars.githubusercontent.com/u/36015203?s=200
+    keywords:
+    - dns
+    - coredns
+    - nodelocaldns
+    - node-cache
+    - cilium
+    kubeVersion: '>=1.34.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: node-local-dns
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/kubernetes-sigs/node-local-dns
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/node-local-dns-0.1.0/node-local-dns-0.1.0.tgz
+    version: 0.1.0
+  prometheus-operator-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v0.96.0
+      artifacthub.io/crds: |
+        - kind: AlertmanagerConfig
+          version: v1alpha1
+          name: alertmanagerconfigs.monitoring.coreos.com
+          displayName: AlertmanagerConfig
+          description: >-
+            AlertmanagerConfig configures the Prometheus Alertmanager, specifying how
+            alerts should be grouped, inhibited and notified to external systems.
+        - kind: Alertmanager
+          version: v1
+          name: alertmanagers.monitoring.coreos.com
+          displayName: Alertmanager
+          description: >-
+            The `Alertmanager` custom resource definition (CRD) defines a desired
+            [Alertmanager](https://prometheus.io/docs/alerting) setup to run in a Kubernetes cluster
+        - kind: PodMonitor
+          version: v1
+          name: podmonitors.monitoring.coreos.com
+          displayName: PodMonitor
+          description: >-
+            The `PodMonitor` custom resource definition (CRD) defines how `Prometheus` and
+            `PrometheusAgent` can scrape metrics from a group of pods
+        - kind: Probe
+          version: v1
+          name: probes.monitoring.coreos.com
+          displayName: Probe
+          description: >-
+            The `Probe` custom resource definition (CRD) defines how to scrape metrics from
+            prober exporters such as the [blackbox
+            exporter](https://github.com/prometheus/blackbox_exporter)
+        - kind: PrometheusAgent
+          version: v1alpha1
+          name: prometheusagents.monitoring.coreos.com
+          displayName: PrometheusAgent
+          description: >-
+            The `PrometheusAgent` custom resource definition (CRD) defines a desired
+            [Prometheus Agent](https://prometheus.io/blog/2021/11/16/agent/) setup to run in a
+            Kubernetes cluster
+        - kind: Prometheus
+          version: v1
+          name: prometheuses.monitoring.coreos.com
+          displayName: Prometheus
+          description: >-
+            The `Prometheus` custom resource definition (CRD) defines a desired
+            [Prometheus](https://prometheus.io/docs/prometheus) setup to run in a Kubernetes cluster
+        - kind: PrometheusRule
+          version: v1
+          name: prometheusrules.monitoring.coreos.com
+          displayName: PrometheusRule
+          description: >-
+            The `PrometheusRule` custom resource definition (CRD) defines
+            [alerting](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) and
+            [recording](https://prometheus.io/docs/promet...
+        - kind: ScrapeConfig
+          version: v1alpha1
+          name: scrapeconfigs.monitoring.coreos.com
+          displayName: ScrapeConfig
+          description: >-
+            ScrapeConfig defines a namespaced Prometheus scrape_config to be aggregated
+            across multiple namespaces into the Prometheus configuration.
+        - kind: ServiceMonitor
+          version: v1
+          name: servicemonitors.monitoring.coreos.com
+          displayName: ServiceMonitor
+          description: >-
+            The `ServiceMonitor` custom resource definition (CRD) defines how `Prometheus`
+            and `PrometheusAgent` can scrape metrics from a group of services
+        - kind: ThanosRuler
+          version: v1
+          name: thanosrulers.monitoring.coreos.com
+          displayName: ThanosRuler
+          description: >-
+            The `ThanosRuler` custom resource definition (CRD) defines a desired [Thanos
+            Ruler](https://github.com/thanos-io/thanos/blob/main/docs/components/rule.md) setup
+            to run in a Kubernetes cluster
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://prometheus-operator.dev
+        - name: Upstream repository
+          url: https://github.com/prometheus-operator/prometheus-operator
+        - name: Upstream CRD source (example/prometheus-operator-crd)
+          url: >-
+            https://github.com/prometheus-operator/prometheus-operator/tree/v0.96.0/example/prometheus-operator-crd
+        - name: Chart source
+          url: >-
+            https://github.com/dsohqlab/helm-charts/tree/main/charts/prometheus-operator-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 58a89e91664749654874a06d26cb654755efb48e
+      helm.dsohqlab.com/upstream-repo: https://github.com/prometheus-operator/prometheus-operator
+      helm.dsohqlab.com/upstream-tag: v0.96.0
+    apiVersion: v2
+    appVersion: 0.96.0
+    created: "2026-12-21T12:48:18.675090933Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Prometheus
+      Operator (Prometheus, Alertmanager, ServiceMonitor, PodMonitor, PrometheusRule
+      and related monitoring.coreos.com resources)
+    digest: 27d9dd6e37b5f3dc10b20b12fe51f56f23e32e413b853853fad1992b3941ce6f
+    home: https://prometheus-operator.dev
+    icon: https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg
+    keywords:
+    - crds
+    - prometheus-operator
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: prometheus-operator-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/prometheus-operator/prometheus-operator
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/prometheus-operator-crds-0.96.0/prometheus-operator-crds-0.96.0.tgz
+    version: 0.96.0
   secrets-store-csi-driver-crds:
   - annotations:
       artifacthub.io/changes: |
@@ -2114,6 +3168,103 @@ entries:
     - https://github.com/dsohqlab/helm-charts/releases/download/secrets-store-csi-driver-crds-1.6.1/secrets-store-csi-driver-crds-1.6.1.tgz
     version: 1.6.1
   traefik-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v3.8.3
+      artifacthub.io/crds: |
+        - kind: IngressRoute
+          version: v1alpha1
+          name: ingressroutes.traefik.io
+          displayName: IngressRoute
+          description: IngressRoute is the CRD implementation of a Traefik HTTP Router.
+        - kind: IngressRouteTCP
+          version: v1alpha1
+          name: ingressroutetcps.traefik.io
+          displayName: IngressRouteTCP
+          description: IngressRouteTCP is the CRD implementation of a Traefik TCP Router.
+        - kind: IngressRouteUDP
+          version: v1alpha1
+          name: ingressrouteudps.traefik.io
+          displayName: IngressRouteUDP
+          description: IngressRouteUDP is a CRD implementation of a Traefik UDP Router.
+        - kind: Middleware
+          version: v1alpha1
+          name: middlewares.traefik.io
+          displayName: Middleware
+          description: Middleware is the CRD implementation of a Traefik Middleware
+        - kind: MiddlewareTCP
+          version: v1alpha1
+          name: middlewaretcps.traefik.io
+          displayName: MiddlewareTCP
+          description: MiddlewareTCP is the CRD implementation of a Traefik TCP middleware
+        - kind: ServersTransport
+          version: v1alpha1
+          name: serverstransports.traefik.io
+          displayName: ServersTransport
+          description: ServersTransport is the CRD implementation of a ServersTransport
+        - kind: ServersTransportTCP
+          version: v1alpha1
+          name: serverstransporttcps.traefik.io
+          displayName: ServersTransportTCP
+          description: ServersTransportTCP is the CRD implementation of a TCPServersTransport
+        - kind: TLSOption
+          version: v1alpha1
+          name: tlsoptions.traefik.io
+          displayName: TLSOption
+          description: >-
+            TLSOption is the CRD implementation of a Traefik TLS Option, allowing to
+            configure some parameters of the TLS connection
+        - kind: TLSStore
+          version: v1alpha1
+          name: tlsstores.traefik.io
+          displayName: TLSStore
+          description: TLSStore is the CRD implementation of a Traefik TLS Store
+        - kind: TraefikService
+          version: v1alpha1
+          name: traefikservices.traefik.io
+          displayName: TraefikService
+          description: TraefikService is the CRD implementation of a Traefik Service
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://traefik.io
+        - name: Upstream repository
+          url: https://github.com/traefik/traefik
+        - name: >-
+            Upstream CRD source
+            (docs/content/reference/dynamic-configuration/kubernetes-crd-definition-v1.yml)
+          url: >-
+            https://github.com/traefik/traefik/tree/v3.8.3/docs/content/reference/dynamic-configuration/kubernetes-crd-definition-v1.yml
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/traefik-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: c2f95b0c01003af5c1807f2fe7d1ab75948b8de0
+      helm.dsohqlab.com/upstream-repo: https://github.com/traefik/traefik
+      helm.dsohqlab.com/upstream-tag: v3.8.3
+    apiVersion: v2
+    appVersion: 3.8.3
+    created: "2026-12-21T12:48:18.982961415Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Traefik
+      Proxy (IngressRoutes, Middlewares, TLS options, transports)
+    digest: 68007273314331ec9bbb5a91870abf7c00a4d2ff1ac40361c99f09e07a492092
+    home: https://traefik.io
+    icon: https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefikproxy-icon-color.png
+    keywords:
+    - crds
+    - traefik
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: traefik-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/traefik/traefik
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/traefik-crds-3.8.3/traefik-crds-3.8.3.tgz
+    version: 3.8.3
   - annotations:
       artifacthub.io/changes: |
         - Initial release, CRDs from upstream v3.8.1
@@ -2502,6 +3653,128 @@ entries:
     urls:
     - https://github.com/dsohqlab/helm-charts/releases/download/traefik-crds-3.7.16/traefik-crds-3.7.16.tgz
     version: 3.7.16
+  velero-crds:
+  - annotations:
+      artifacthub.io/changes: |
+        - Initial release, CRDs from upstream v1.19.0
+      artifacthub.io/crds: |
+        - kind: BackupRepository
+          version: v1
+          name: backuprepositories.velero.io
+          displayName: BackupRepository
+          description: BackupRepository custom resource
+        - kind: Backup
+          version: v1
+          name: backups.velero.io
+          displayName: Backup
+          description: >-
+            Backup is a Velero resource that represents the capture of Kubernetes cluster
+            state at a point in time (API objects and associated volume state).
+        - kind: BackupStorageLocation
+          version: v1
+          name: backupstoragelocations.velero.io
+          displayName: BackupStorageLocation
+          description: BackupStorageLocation is a location where Velero stores backup objects
+        - kind: DataDownload
+          version: v2alpha1
+          name: datadownloads.velero.io
+          displayName: DataDownload
+          description: >-
+            DataDownload acts as the protocol between data mover plugins and data mover
+            controller for the datamover restore operation
+        - kind: DataUpload
+          version: v2alpha1
+          name: datauploads.velero.io
+          displayName: DataUpload
+          description: >-
+            DataUpload acts as the protocol between data mover plugins and data mover
+            controller for the datamover backup operation
+        - kind: DeleteBackupRequest
+          version: v1
+          name: deletebackuprequests.velero.io
+          displayName: DeleteBackupRequest
+          description: DeleteBackupRequest is a request to delete one or more backups.
+        - kind: DownloadRequest
+          version: v1
+          name: downloadrequests.velero.io
+          displayName: DownloadRequest
+          description: >-
+            DownloadRequest is a request to download an artifact from backup object
+            storage, such as a backup log file.
+        - kind: PodVolumeBackup
+          version: v1
+          name: podvolumebackups.velero.io
+          displayName: PodVolumeBackup
+          description: PodVolumeBackup custom resource
+        - kind: PodVolumeRestore
+          version: v1
+          name: podvolumerestores.velero.io
+          displayName: PodVolumeRestore
+          description: PodVolumeRestore custom resource
+        - kind: Restore
+          version: v1
+          name: restores.velero.io
+          displayName: Restore
+          description: >-
+            Restore is a Velero resource that represents the application of resources from
+            a Velero backup to a target Kubernetes cluster.
+        - kind: Schedule
+          version: v1
+          name: schedules.velero.io
+          displayName: Schedule
+          description: >-
+            Schedule is a Velero resource that represents a pre-scheduled or periodic
+            Backup that should be run.
+        - kind: ServerStatusRequest
+          version: v1
+          name: serverstatusrequests.velero.io
+          displayName: ServerStatusRequest
+          description: >-
+            ServerStatusRequest is a request to access current status information about the
+            Velero server.
+        - kind: VolumeSnapshotLocation
+          version: v1
+          name: volumesnapshotlocations.velero.io
+          displayName: VolumeSnapshotLocation
+          description: VolumeSnapshotLocation is a location where Velero stores volume snapshots.
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Upstream project
+          url: https://velero.io
+        - name: Upstream repository
+          url: https://github.com/vmware-tanzu/velero
+        - name: Upstream CRD source (config/crd)
+          url: https://github.com/vmware-tanzu/velero/tree/v1.19.0/config/crd
+        - name: Chart source
+          url: https://github.com/dsohqlab/helm-charts/tree/main/charts/velero-crds
+        - name: Verify signature and attestations
+          url: https://github.com/dsohqlab/helm-charts#verifying-what-you-install
+      helm.dsohqlab.com/upstream-commit: 037f46918b63b9d4141e4051a22380802c2d615a
+      helm.dsohqlab.com/upstream-repo: https://github.com/vmware-tanzu/velero
+      helm.dsohqlab.com/upstream-tag: v1.19.0
+    apiVersion: v2
+    appVersion: 1.19.0
+    created: "2026-12-21T12:48:19.256756453Z"
+    description: A Helm chart to install the CustomResourceDefinitions for Velero
+      (backups, restores, schedules, locations, data movers)
+    digest: 1f7f439a65919f75b1d549bf40ac63e1aa238cbd1b76e41da31e5a3e16ed1f53
+    home: https://velero.io
+    icon: https://raw.githubusercontent.com/vmware-tanzu/velero/main/assets/stacked/199150-vmw-os-lgo-velero-final_stacked-gry.png
+    keywords:
+    - crds
+    - velero
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: dsohqlab
+      url: https://github.com/dsohqlab
+    name: velero-crds
+    sources:
+    - https://github.com/dsohqlab/helm-charts
+    - https://github.com/vmware-tanzu/velero
+    type: application
+    urls:
+    - https://github.com/dsohqlab/helm-charts/releases/download/velero-crds-1.19.0/velero-crds-1.19.0.tgz
+    version: 1.19.0
   vertical-pod-autoscaler-crds:
   - annotations:
       artifacthub.io/changes: |
@@ -2561,4 +3834,4 @@ entries:
     urls:
     - https://github.com/dsohqlab/helm-charts/releases/download/vertical-pod-autoscaler-crds-1.8.1/vertical-pod-autoscaler-crds-1.8.1.tgz
     version: 1.8.1
-generated: "2026-12-08T14:56:10.525268831Z"
+generated: "2026-12-21T12:48:19.256840043Z"
